@@ -1,14 +1,14 @@
-# MoeMail
+# YanMail
 
 > Temporary email service with CLI tool for AI Agents
 
-MoeMail provides disposable email addresses. Install the CLI for programmatic access:
+YanMail provides disposable email addresses. Install the CLI for programmatic access:
 
 ## CLI Tool
 
 Install: npm i -g @moemail/cli
 
-Setup: moemail config set api-url https://moemail.app && moemail config set api-key YOUR_KEY
+Setup: moemail config set api-url https://em.102758.xyz && moemail config set api-key YOUR_KEY
 
 Commands:
 - moemail create --domain <domain> --expiry <1h|24h|3d|permanent> --json
