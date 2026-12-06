@@ -3,11 +3,10 @@ import { notFound } from "next/navigation"
 import { getTranslations } from "next-intl/server"
 import { i18n, type Locale } from "@/i18n/config"
 import type { Metadata, Viewport } from "next"
-import { FloatMenu } from "@/components/float-menu"
 import { ThemeProvider } from "@/components/theme/theme-provider"
 import { Toaster } from "@/components/ui/toaster"
 import { cn } from "@/lib/utils"
-import { zpix } from "../fonts"
+import { brandFont } from "../fonts"
 import "../globals.css"
 import { Providers } from "../providers"
 
@@ -119,8 +118,8 @@ export default async function LocaleLayout({
       </head>
       <body 
         className={cn(
-          zpix.variable,
-          "font-zpix min-h-screen antialiased",
+          brandFont.variable,
+          "min-h-screen antialiased",
           "bg-background text-foreground",
           "transition-colors duration-300"
         )}
@@ -135,7 +134,6 @@ export default async function LocaleLayout({
           <Providers>
             <NextIntlClientProvider locale={locale} messages={messages}>
               {children}
-              <FloatMenu />
             </NextIntlClientProvider>
           </Providers>
           <Toaster />
