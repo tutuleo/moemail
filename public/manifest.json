@@ -1,7 +1,7 @@
 {
   "name": "YanMail",
   "short_name": "YanMail",
-  "description": "临时邮箱服务",
+  "description": "内部邮箱服务",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
@@ -20,4 +20,4 @@
       "purpose": "any maskable"
     }
   ]
-} 
+}

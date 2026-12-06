@@ -9,7 +9,7 @@ import type { Locale } from "@/i18n/config"
 
 export const runtime = "edge"
 
-export default async function MoePage({
+export default async function YanPage({
   params,
 }: {
   params: Promise<{ locale: string }>
