@@ -1,7 +1,5 @@
 {
   "title": "YanMail",
-  "subtitle": "內部郵箱 · 僅限授權成員使用",
-  "note": "支援帳號密碼、GitHub 或 Google 登入",
   "actions": {
     "enterMailbox": "進入郵箱",
     "getStarted": "開始使用"

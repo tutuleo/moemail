@@ -1,7 +1,5 @@
 {
   "title": "YanMail",
-  "subtitle": "내부 메일 · 승인된 멤버 전용",
-  "note": "비밀번호, GitHub, Google로 로그인할 수 있습니다",
   "actions": {
     "enterMailbox": "메일함 입장",
     "getStarted": "시작하기"

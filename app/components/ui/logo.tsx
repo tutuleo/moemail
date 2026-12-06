@@ -1,15 +1,15 @@
 "use client"
 
 import Link from "next/link"
-import { YanMark } from "./yan-logo"
+import { BrandMark } from "./brand-mark"
 
 export function Logo() {
   return (
     <Link
       href="/"
-      className="flex items-center gap-2.5 hover:opacity-80 transition-opacity"
+      className="flex items-center gap-2 hover:opacity-80 transition-opacity"
     >
-      <YanMark className="w-8 h-8 rounded-[9px]" />
+      <BrandMark className="w-8 h-8" />
       <span className="font-brand text-xl leading-none bg-clip-text text-transparent bg-gradient-to-r from-primary to-sky-500">
         YanMail
       </span>

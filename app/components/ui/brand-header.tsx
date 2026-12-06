@@ -4,7 +4,7 @@ import Link from "next/link"
 import { useTranslations } from "next-intl"
 import { Button } from "@/components/ui/button"
 import { ExternalLink, Mail } from "lucide-react"
-import { YanMark } from "@/components/ui/yan-logo"
+import { BrandMark } from "@/components/ui/brand-mark"
 
 interface BrandHeaderProps {
   title?: string
@@ -29,7 +29,7 @@ export function BrandHeader({
           href="/"
           className="flex items-center gap-3 hover:opacity-80 transition-opacity group"
         >
-          <YanMark className="w-12 h-12 rounded-[13px] group-hover:scale-105 transition-transform duration-200" />
+          <BrandMark className="w-12 h-12 group-hover:scale-105 transition-transform duration-200" />
           <span className="font-brand text-3xl leading-none bg-clip-text text-transparent bg-gradient-to-r from-primary to-sky-500">
             YanMail
           </span>

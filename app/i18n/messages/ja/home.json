@@ -1,7 +1,5 @@
 {
   "title": "YanMail",
-  "subtitle": "内部メール · 許可されたメンバー専用",
-  "note": "パスワード・GitHub・Google でログインできます",
   "actions": {
     "enterMailbox": "メールボックスに入る",
     "getStarted": "今すぐ始める"
